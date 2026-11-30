@@ -2469,12 +2469,24 @@
   </url>
   <url>
     <loc>https://plated.gallery/chicago/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://plated.gallery/chicago/submit.html</loc>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/horchata-chai-carino.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/e7f40d04-0dc7-46c2-b4ec-aa43f0e5ce9c-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/blueberry-and-corn-boka.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/4ded5d41-a907-4822-88fa-034984cc0fc6-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://plated.gallery/chicago/dish/catalpa-grove-lamb-oriole.html</loc>
