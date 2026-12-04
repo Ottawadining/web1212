@@ -2469,12 +2469,60 @@
   </url>
   <url>
     <loc>https://plated.gallery/chicago/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://plated.gallery/chicago/submit.html</loc>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/agnolotti-daisies.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/ae438054-14a0-4587-bdf5-68fddd851e1a-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/chile-en-nogada-topolobampo.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/86d8a8cb-fb17-4937-b3f1-0d2ead3e1917-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/lamb-saddle-sepia.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/37548744-8a24-4d0c-b83b-e8ead4f1dae6-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/fennel-ice-cream-schwa.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/c57c8da0-36ef-403d-aefa-a31f08b0de64-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/delicata-squash-next.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/e8601880-643d-4166-b328-9f72a4aa418c-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/12-layer-german-chocolate-cake-moody-tongue.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/63ea5040-c4f2-499c-b73d-c9d88d674888-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/braised-pork-rib-mako.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/70895f33-7537-44d9-a059-be53d3548687-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/cauliflower-koliwada-indienne.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/79b4ba09-cdfb-4a59-8eae-943e457d234c-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://plated.gallery/chicago/dish/lamb-roulade-galit.html</loc>
