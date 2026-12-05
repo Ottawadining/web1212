@@ -2469,12 +2469,18 @@
   </url>
   <url>
     <loc>https://plated.gallery/chicago/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://plated.gallery/chicago/submit.html</loc>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/atlantic-bluefin-giant.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/9a358593-d487-4056-94a4-3974aa7f2652-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://plated.gallery/chicago/dish/agnolotti-daisies.html</loc>
