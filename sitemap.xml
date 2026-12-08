@@ -2469,12 +2469,54 @@
   </url>
   <url>
     <loc>https://plated.gallery/chicago/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://plated.gallery/chicago/submit.html</loc>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/scallops-with-zaitoon-and-fermented-pepper-beurre-blanc-sifr.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/59d38e7b-55f5-4ae3-b5ea-578827377396-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/fire-chicken-mott-st.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/209d77c9-33cb-473c-868e-56d3df3ee952-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/saka-morra-mi-tocaya-antojeria.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/8f275879-5a25-4936-b1d3-ff3269fc8e1f-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/hamachi-crudo-lula-cafe.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/45bbc17b-52d6-4c09-bc3f-9ede8f02ed60-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/pumpkin-pappardelle-longman-and-eagle.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/b308d00a-f6f0-4198-9e5d-25faa483423b-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/radicchio-and-shallot-salad-lardon.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/beb33616-3a0f-474f-9158-9c2443b13e39-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/bo-kho-haisous-vietnamese-kitchen.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/3b18b15d-e889-4c22-afaa-6512ed6337df-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://plated.gallery/chicago/dish/atlantic-bluefin-giant.html</loc>
