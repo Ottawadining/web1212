@@ -2469,12 +2469,24 @@
   </url>
   <url>
     <loc>https://plated.gallery/chicago/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://plated.gallery/chicago/submit.html</loc>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/buckwheat-gnocchi-table-donkey-and-stick.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/28e29160-24c3-4c04-871e-5928a0a2414c-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/duck-wing-65-superkhana-international.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/66629a62-27be-4b0f-a78e-efa6a9bc98b7-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://plated.gallery/chicago/dish/scallops-with-zaitoon-and-fermented-pepper-beurre-blanc-sifr.html</loc>
