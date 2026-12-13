@@ -12,6 +12,7 @@ const CITIES = {
   paris: { name: 'Paris', base: 'https://plated.gallery/paris' },
   copenhagen: { name: 'Copenhagen', base: 'https://plated.gallery/copenhagen' },
   chicago: { name: 'Chicago', base: 'https://plated.gallery/chicago' },
+  tokyo: { name: 'Tokyo', base: 'https://plated.gallery/tokyo' },
 };
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
