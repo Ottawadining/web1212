@@ -2469,12 +2469,36 @@
   </url>
   <url>
     <loc>https://plated.gallery/chicago/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://plated.gallery/chicago/submit.html</loc>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/brussels-sprouts-the-dearborn.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/a4b469b3-ffc5-4b46-8b8e-d413c2cb3581-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/cappalletti-alla-vita.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/8ce71c41-6b1e-41ec-ba37-eb4d3f904bf7-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/enchiladas-de-mole-chichilo-frontera-grill.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/ede5cb84-3573-40ec-b695-e435e2088e07-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/chicago/dish/roasted-sea-bass-the-publican.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/5874b3f9-42d3-4c37-80cd-d928ba8630b6-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://plated.gallery/chicago/dish/whole-new-zealand-snapper-shaw-s-crab-house.html</loc>
@@ -2721,5 +2745,14 @@
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/7b5f0f9c-215a-4584-924b-28f495863d50-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plated.gallery/tokyo/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://plated.gallery/tokyo/submit.html</loc>
+    <priority>0.3</priority>
   </url>
 </urlset>
