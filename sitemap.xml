@@ -2755,4 +2755,10 @@
     <loc>https://plated.gallery/tokyo/submit.html</loc>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://plated.gallery/tokyo/dish/sanshu-pork-est.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://sxqogesrijgbvdqgqzti.supabase.co/storage/v1/object/public/dishes/2026/a8da3219-8eb8-4232-83f9-9ad3ec3ebd6e-1600.webp</image:loc></image:image>
+  </url>
 </urlset>
